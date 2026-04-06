@@ -1,0 +1,7 @@
+## Interface: 20500
+## Title: Spell Book Scrolling
+## Notes: Use mouse wheel to flip spellbook pages
+## Author: Gweek
+## Version: 1.0
+
+ScrollSpellBook.lua
